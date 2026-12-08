@@ -5,6 +5,12 @@
 #include <ctime>
 #include <memory>
 
+#ifdef __APPLE__
+#include <mach-o/dyld.h>
+#include <unistd.h>
+#include <libgen.h>
+#endif
+
 class AppMukJjiPpa : public Midas::Application {
 private:
     std::unique_ptr<Midas::Scene> escenaActual;
@@ -41,6 +47,14 @@ public:
 };
 
 int main() {
+#ifdef __APPLE__
+    char path[1024];
+    uint32_t size = sizeof(path);
+    if (_NSGetExecutablePath(path, &size) == 0) {
+        chdir(dirname(path));
+    }
+#endif
+
     std::srand(static_cast<unsigned int>(std::time(nullptr)));
 
     AppMukJjiPpa app;
