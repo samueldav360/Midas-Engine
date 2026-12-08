@@ -19,3 +19,11 @@ cd build
 cmake ..
 cmake --build .
 ./PiedraPapelTijera
+
+<img width="776" height="582" alt="Captura de Pantalla 2026-12-08 a la(s) 1 01 21 a m" src="https://github.com/user-attachments/assets/ea0b6630-903a-4e23-a1a1-82dcdae74b6a" />
+
+
+
+https://github.com/user-attachments/assets/1d3d5548-edee-418f-9816-185d3310296a
+
+
