@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/cc  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\"  -o CMakeFiles/glad.dir/vendor/glad/src/glad.c.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/src/glad.c\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/src/glad.c",
+  "output": "CMakeFiles/glad.dir/vendor/glad/src/glad.c.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Core/Application.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Core/Application.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Core/Application.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Core/Application.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Core/Input.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Core/Input.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Core/Input.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Core/Input.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Renderer/Animation.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Animation.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Animation.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Renderer/Animation.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Renderer/Camera2D.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Camera2D.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Camera2D.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Renderer/Camera2D.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Renderer/Renderer.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Renderer.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Renderer.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Renderer/Renderer.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Renderer/Shader.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Shader.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Shader.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Renderer/Shader.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Renderer/Texture.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Texture.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Renderer/Texture.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Renderer/Texture.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Scene/Entity.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Scene/Entity.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Scene/Entity.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Scene/Entity.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/Engine.dir/Engine/src/Scene/Scene.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Scene/Scene.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/src/Scene/Scene.cpp",
+  "output": "CMakeFiles/Engine.dir/Engine/src/Scene/Scene.cpp.o"
+},
+{
+  "directory": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build",
+  "command": "/usr/bin/c++  -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Engine/include\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor\" -I\"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/vendor/glad/include\" -std=gnu++17 -o CMakeFiles/PiedraPapelTijera.dir/Games/Sandbox/main.cpp.o -c \"/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Games/Sandbox/main.cpp\"",
+  "file": "/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/Games/Sandbox/main.cpp",
+  "output": "CMakeFiles/PiedraPapelTijera.dir/Games/Sandbox/main.cpp.o"
+}
+]

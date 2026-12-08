@@ -1,0 +1,2 @@
+/usr/bin/ar qc libEngine.a CMakeFiles/Engine.dir/Engine/src/Core/Application.cpp.o CMakeFiles/Engine.dir/Engine/src/Core/Input.cpp.o CMakeFiles/Engine.dir/Engine/src/Renderer/Animation.cpp.o CMakeFiles/Engine.dir/Engine/src/Renderer/Camera2D.cpp.o CMakeFiles/Engine.dir/Engine/src/Renderer/Renderer.cpp.o CMakeFiles/Engine.dir/Engine/src/Renderer/Shader.cpp.o CMakeFiles/Engine.dir/Engine/src/Renderer/Texture.cpp.o CMakeFiles/Engine.dir/Engine/src/Scene/Entity.cpp.o CMakeFiles/Engine.dir/Engine/src/Scene/Scene.cpp.o
+/usr/bin/ranlib libEngine.a

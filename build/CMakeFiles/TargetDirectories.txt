@@ -1,0 +1,5 @@
+/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build/CMakeFiles/glad.dir
+/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build/CMakeFiles/Engine.dir
+/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build/CMakeFiles/PiedraPapelTijera.dir
+/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build/CMakeFiles/edit_cache.dir
+/Users/stevengutierrez/Desktop/hackclub/taiyaki/Midas engine/build/CMakeFiles/rebuild_cache.dir

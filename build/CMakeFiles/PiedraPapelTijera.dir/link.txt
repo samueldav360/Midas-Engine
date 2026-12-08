@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/PiedraPapelTijera.dir/Games/Sandbox/main.cpp.o -o PiedraPapelTijera  -Wl,-rpath,/usr/local/lib libEngine.a /usr/local/lib/libglfw.3.5.dylib libglad.a
