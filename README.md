@@ -12,3 +12,10 @@ Game example:
 3. Me: Scissors, opponent: Scissors -> since I was the attacker and we rolled the same number, I win.
 
 Within the game, the attacker has a rectangle at the top.
+
+To compile and run, copy and paste this into the terminal from the project root on Linux or MacOS.
+mkdir -p build
+cd build
+cmake ..
+cmake --build .
+./PiedraPapelTijera
