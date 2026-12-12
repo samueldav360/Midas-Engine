@@ -3,6 +3,7 @@
 #include "Core/Application.h"
 #include "Core/Input.h"
 #include "Core/Math.h"
+#include "Core/Audio.h"
 
 #include "Renderer/Shader.h"
 #include "Renderer/Texture.h"

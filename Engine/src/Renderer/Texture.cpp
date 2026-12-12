@@ -1,6 +1,10 @@
 #include "Renderer/Texture.h"
-#include <glad/glad.h>
 #include <iostream>
+#ifdef __EMSCRIPTEN__
+    #include <GLES3/gl3.h>
+#else
+    #include <glad/glad.h>
+#endif
 
 #define STB_IMAGE_IMPLEMENTATION
 #include "stb_image/stb_image.h"

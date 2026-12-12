@@ -9,6 +9,7 @@ namespace Midas {
         virtual ~Application();
 
         void Run();
+        void Step();
 
         virtual void OnStart() {}
         virtual void OnUpdate(float deltaTime) {}
@@ -16,5 +17,6 @@ namespace Midas {
     private:
         GLFWwindow* m_Window = nullptr;
         bool m_Running = true;
+        float m_UltimoFrame = 0.0f;
     };
 }

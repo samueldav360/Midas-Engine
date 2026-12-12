@@ -1,6 +1,11 @@
 #include "Engine/include/Renderer/Renderer2D.h"
 #include "Engine/include/Renderer/Shader.h"
-#include <glad/glad.h>
+
+#ifdef __EMSCRIPTEN__
+    #include <GLES3/gl3.h>
+#else
+    #include <glad/glad.h>
+#endif
 
 namespace Midas {
 
@@ -58,8 +63,15 @@ namespace Midas {
         unsigned int whiteData = 0xffffffff;
         glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, 1, 1, 0, GL_RGBA, GL_UNSIGNED_BYTE, &whiteData);
 
-        const std::string vertexSrc = R"(
-            #version 330 core
+#ifdef __EMSCRIPTEN__
+        const std::string vertexHeader = "#version 300 es\nprecision mediump float;\n";
+        const std::string fragmentHeader = "#version 300 es\nprecision mediump float;\n";
+#else
+        const std::string vertexHeader = "#version 330 core\n";
+        const std::string fragmentHeader = "#version 330 core\n";
+#endif
+
+        const std::string vertexSrc = vertexHeader + R"(
             layout (location = 0) in vec2 aPos;
             layout (location = 1) in vec2 aTexCoord;
 
@@ -89,8 +101,7 @@ namespace Midas {
             }
         )";
 
-        const std::string fragmentSrc = R"(
-            #version 330 core
+        const std::string fragmentSrc = fragmentHeader + R"(
             in vec2 vTexCoord;
             out vec4 FragColor;
 

@@ -1,5 +1,11 @@
 #include "Engine/include/Renderer/Shader.h"
-#include <glad/glad.h>
+
+#ifdef __EMSCRIPTEN__
+    #include <GLES3/gl3.h>
+#else
+    #include <glad/glad.h>
+#endif
+
 #include <iostream>
 
 namespace Midas {
@@ -35,7 +41,9 @@ namespace Midas {
         glAttachShader(m_RendererID, vs);
         glAttachShader(m_RendererID, fs);
         glLinkProgram(m_RendererID);
+#ifndef __EMSCRIPTEN__
         glValidateProgram(m_RendererID);
+#endif
 
         glDeleteShader(vs);
         glDeleteShader(fs);
