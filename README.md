@@ -24,6 +24,37 @@ cmake --build .
 
 
 
+If you are going to download the itchio demo (https://samueldav360.itch.io/jan-ken-blindbeta):
+1. download the .zip file
+2. unzip it
+3. open the "build" folder
+4. Open the PiedraPapelTijera application.
+
+
+How to Run Locally;
+Prerequisites:
+- A C++17 compatible compiler (Clang, GCC, or MSVC)
+- [CMake](https://cmake.org/) (3.16 or higher)
+- [GLFW 3](https://www.glfw.org/) installed on your system
+
+
+1. Clone the repository
+   
+Option 1: Build & Run Natively (macOS / Linux)
+1. Configure and build with CMake:
+cmake -B build
+cmake --build build
+2. Run the game from the build/ directory
+cd build
+./JanKenBlind
+
+Option 2: Build & Run on the Web (If you have the Emscripten SDK (emsdk) installed:)
+1) write in yhe terminal
+./export_web.sh
+emrun --no_browser --port 8080 web/index.html
+2) Then open http://localhost:8080 in your browser.
+
+
 https://github.com/user-attachments/assets/1d3d5548-edee-418f-9816-185d3310296a
 
 
