@@ -31,7 +31,8 @@ If you are going to download the itchio demo (https://samueldav360.itch.io/jan-k
 4. Open the PiedraPapelTijera application.
 
 
-How to Run Locally;
+
+if you’re going to play by downloading the repository:
 Prerequisites:
 - A C++17 compatible compiler (Clang, GCC, or MSVC)
 - [CMake](https://cmake.org/) (3.16 or higher)
